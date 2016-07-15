@@ -2,6 +2,8 @@
 
 ## Usage
 
+To run this, you need NodeJS installed in youru system.
+
 ``` bash
 git clone https://github.com/coderuse/ping-url.git
 
@@ -12,7 +14,9 @@ cd ping-url && npm install
 node index.js
 ```
 
-In this project we have used `later` [i](http://bunkat.github.io/later/). So you can set the interval in `config/default.json` by text format.
+In this project we have used [later](http://bunkat.github.io/later/). So you can set the interval in `config/default.json` by text format.
+
+To use [Firebase](https://firebase.google.com) sign up and create a service account as described [her](https://firebase.google.com/docs/server/setup) and store the content of the downloaded json file as `serviceAccountCredentials.json` in `config` folder.
 
 ```
     Copyright (c)  2016  Arnab Das <arnab@coderuse.com>.
